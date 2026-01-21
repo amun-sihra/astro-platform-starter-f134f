@@ -41,3 +41,7 @@ netlify link
 ```
 npm run dev
 ```
+
+---
+
+> Why do Java developers wear glasses? Because they can't C#.

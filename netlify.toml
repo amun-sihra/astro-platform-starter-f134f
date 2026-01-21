@@ -1,0 +1,18 @@
+[build]
+  command = "npm run build"
+
+[build.environment]
+  BASE_VAR = "default"
+
+[context."feat/*"]
+  command = "echo 'Building feature branch' && npm run build"
+
+[context."feat/*".environment]
+  FEATURE_MODE = "true"
+  BASE_VAR = "feature-override"
+
+[context."feat/special"]
+  command = "echo 'Building special feature' && npm run build"
+
+[context."feat/special".environment]
+  SPECIAL = "yes"
